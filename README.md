@@ -88,3 +88,18 @@ npm run preview
 ```
 
 El resultado de `npm run build` se genera en `dist/` y puede publicarse en un servicio de alojamiento de archivos estáticos. El comando `preview` se utiliza para comprobar esa compilación en el entorno local.
+
+## Stack tecnológico (Backend)
+
+**Framework:** [FastAPI](https://fastapi.tiangolo.com/), un framework web de Python para construir APIs REST. Con él se definen los endpoints, se validan los datos de entrada y se devuelven respuestas en JSON. Además genera la documentación interactiva de la API en `/docs`.
+
+| Tecnología | Para qué sirve |
+|---|---|
+| **Uvicorn** | Servidor que recibe las peticiones HTTP y ejecuta la app de FastAPI |
+| **Pydantic** | Valida los datos de entrada y define la estructura de las respuestas (incluido con FastAPI) |
+| **SQLAlchemy** | ORM: permite trabajar con la base de datos usando clases de Python en vez de SQL |
+| **SQLite** | Base de datos que se guarda en un archivo local |
+| **pydantic-settings** | Lee la configuración de la app desde variables de entorno |
+| **python-dotenv** | Carga las variables del archivo `.env` |
+| **pytest** | Ejecuta los tests |
+| **httpx** | Lo usa el `TestClient` de FastAPI para simular llamadas a la API en los tests |
